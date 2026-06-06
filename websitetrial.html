@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katalog Alatan Hiking</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+
+        .catalog {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: white;
+            width: 250px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 15px;
+        }
+
+        .card-content h2 {
+            margin-top: 0;
+            color: #27ae60;
+        }
+
+        .price {
+            font-weight: bold;
+            color: #e74c3c;
+        }
+
+        button {
+            background-color: #27ae60;
+            color: white;
+            border: none;
+            padding: 10px;
+            width: 100%;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background-color: #219150;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Pilihan Buah-Buahan</h1>
+
+    <div class="catalog">
+
+        <div class="card">
+            <img src="musafirbuah/pisang.jpg?w=500" alt="Pisang">
+
+            <div class="card-content">
+                <h2>Pisang Emas</h2>
+                <p>Pisang segar dari ladang tempatan.</p>
+                <p class="price">RM14.00/kg</p>
+                <a href="https://shopee.com.my/Pisang-Cavendish-(1kg)-i.208211639.3149017583?extraParams=%7B%22display_model_id%22%3A61369021119%2C%22model_selection_logic%22%3A3%7D&sp_atk=7cf4c1e1-3000-4131-b3df-a8be773450f5&xptdk=7cf4c1e1-3000-4131-b3df-a8be773450f5" target="_blank">
+    <button>Beli sekarang</button>
+</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="musafirbuah/nangka.jpg?w=500" alt="Nangka">
+
+            <div class="card-content">
+                <h2>Nangka Madu</h2>
+                <p>Nangka Madu terbaik dari Sik, Kedah.</p>
+                <p class="price">RM10/kg</p>
+                <a href="https://shopee.com.my/Nangka-Muda-Segar%F0%9F%A5%94%F0%9F%A5%94%F0%9F%A5%94-i.395539490.41830572527?extraParams=%7B%22display_model_id%22%3A320871772403%2C%22model_selection_logic%22%3A3%7D&sp_atk=57f6f051-f250-409d-9590-8a325240d261&xptdk=57f6f051-f250-409d-9590-8a325240d261" target="_blank">
+    <button>Beli sekarang</button>
+</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="musafirbuah/harum manis.jpg?w=500" alt="Harumanis">
+
+            <div class="card-content">
+                <h2>Harumanis</h2>
+                <p>Segar dari Perlis. Puas tak terhingga.</p>
+                <p class="price">RM38/kg</p>
+                <a href="https://shopee.com.my/HARUM-MANIS-ORIGINAL-PERLIS-i.171117338.8951567572?extraParams=%7B%22display_model_id%22%3A45276583363%2C%22model_selection_logic%22%3A3%7D&sp_atk=e68f9bdd-aac7-466b-b671-fc0faabdf090&xptdk=e68f9bdd-aac7-466b-b671-fc0faabdf090" target="_blank">
+    <button>Beli sekarang</button>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
